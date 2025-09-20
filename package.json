@@ -1,0 +1,30 @@
+{
+  "name": "smart-calendar",
+  "version": "1.0.0",
+  "description": "功能完善的智能日历应用，支持农历、黄历、节假日管理和工作制配置",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 8080 -o",
+    "dev": "npx http-server . -p 8080 -o -c-1"
+  },
+  "keywords": [
+    "calendar",
+    "lunar",
+    "chinese",
+    "holiday",
+    "responsive"
+  ],
+  "author": "Smart Calendar Team",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/example/smart-calendar.git"
+  },
+  "bugs": {
+    "url": "https://github.com/example/smart-calendar/issues"
+  },
+  "homepage": "https://github.com/example/smart-calendar#readme"
+}
